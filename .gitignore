@@ -1,0 +1,67 @@
+
+# ==================================================
+# LEARNING LAB - GLOBAL GITIGNORE
+# macOS | SQL | PostgreSQL
+# ==================================================
+
+
+# ==================================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==================================================
+.env                            # Ignore local environment variables
+.env.*                          # Ignore environment-specific files (.env.local, .env.production, etc.)
+!.env.example                   # Allow shared environment variable templates
+
+secrets.json                    # Ignore files potentially containing sensitive credentials
+config.local.json               # Ignore local configuration files
+
+*.key                           # Ignore private or cryptographic key files
+*.pem                           # Ignore PEM certificates and private keys
+
+
+# ==================================================
+# macOS
+# ==================================================
+.DS_Store                    # macOS directory metadata files
+.AppleDouble                 # AppleDouble metadata files
+.LSOverride                  # macOS icon override files
+._*                          # AppleDouble resource fork files
+.Spotlight-V100/             # Spotlight search index
+.Trashes/                    # Volume trash directories
+.fseventsd/                  # macOS filesystem event logs
+.VolumeIcon.icns             # Custom volume icons
+Thumbs.db                    # Windows thumbnail cache                 
+
+
+# ==================================================
+# DATABASES
+# ==================================================
+**/pgdata/                   # Local PostgreSQL data directories
+**/postgres-data/            # PostgreSQL database storage          
+*.db                         # Local database files                       
+
+
+# ==================================================
+# IDEs & EDITORS
+# ==================================================
+.idea/                       # IntelliJ IDEA project settings
+*.iml                        # IntelliJ module files       
+.vscode/                     # Local VS Code workspace settings   
+
+
+# ==================================================
+# LOGS & TEMPORARY FILES
+# ==================================================
+*.log                        # Log files
+*.tmp                        # Temporary files
+*.temp                       # Temporary files
+*.bak                        # Backup files
+*.swp                        # Vim swap files
+*.swo                        # Vim swap files
+*~                           # Editor backup files                        
+
+
+# ==================================================
+# MISCELLANEOUS
+# ==================================================
+.cache/                      # Generic application and tool caches
